@@ -2,7 +2,7 @@
 # Advanced Time Series Forecasting and Anomaly Detection in Transactional Data
 
 
-- **Fabio Antonicoli**
+- **Matteo Piccirilli**
  
 
 
